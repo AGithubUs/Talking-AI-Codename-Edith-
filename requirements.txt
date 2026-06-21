@@ -1,0 +1,8 @@
+import sys
+import time
+import requests
+import speech_recognition as sr
+sys.modules['pyaudio'] = pyaudio
+import pyttsx3
+from datetime import datetime
+import os
